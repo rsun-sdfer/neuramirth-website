@@ -157,8 +157,14 @@
       background: var(--sage);
     }
 
-    section {
-      padding: 90px 0;
+    main > section {
+      display: block;
+      width: 100%;
+      padding: 80px 0;
+    }
+
+    main > .hero {
+      padding: 115px 0 120px;
     }
 
     .section-heading {
@@ -167,9 +173,15 @@
     }
 
     h2 {
-      font-size: clamp(32px, 4vw, 46px);
+      font-size: clamp(34px, 4vw, 42px);
       color: var(--forest);
       margin-bottom: 18px;
+    }
+
+    main > section p {
+      font-family: "DM Sans", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
     }
 
     .section-heading p {
@@ -193,7 +205,7 @@
       padding: 38px;
       border-radius: 4px;
       font-family: "Playfair Display", serif;
-      font-size: 25px;
+      font-size: 22px;
       line-height: 1.5;
       color: var(--forest);
     }
@@ -223,7 +235,7 @@
     }
 
     h3 {
-      font-size: 25px;
+      font-size: 22px;
       color: var(--forest);
       margin: 15px 0;
     }
@@ -378,12 +390,20 @@
         grid-template-columns: 1fr;
       }
 
-      .hero {
+      main > section {
+        padding: 64px 0;
+      }
+
+      main > .hero {
         padding: 85px 0;
       }
 
-      section {
-        padding: 65px 0;
+      h2 {
+        font-size: clamp(30px, 9vw, 38px);
+      }
+
+      main > section p {
+        font-size: 15px;
       }
     }
 
@@ -459,7 +479,8 @@
           assess how their technologies behave, and strengthen the quality foundations behind their products, reinforcing safety, reliability, and user confidence industry‑wide.
         </p>
       </div>
-     </section>
+    </div>
+  </section>
 
   <section class="about" id="about">
     <div class="container about-content">
@@ -469,7 +490,7 @@
         Neuramirth exists to make digital health safer, more consistent, and more trustworthy for the people who rely on it. Our work blends responsible AI practices with a deep understanding of neuroscience and mental health needs. 
         Teams turn to us because we prioritize user safety, ethical integrity, and long‑term confidence—ensuring technology that truly supports human wellbeing
       </p>
-     </div>
+    </div>
   </section>
 
   <section class="model" id="model">
@@ -482,7 +503,8 @@
           enabling organizations to deliver trustworthy experiences across platforms, populations, and regulatory environments.
         </p>
       </div>
-     
+    </div>
+  </section>
 
   <section class="values">
     <div class="container">
